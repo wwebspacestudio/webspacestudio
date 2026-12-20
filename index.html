@@ -3,129 +3,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Web Space Studio — Websites, Shopify & Landing Pages</title>
-<meta name="description" content="Web Space Studio creates websites, Shopify pages, online stores and landing pages in Armenian, Russian and English.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=Noto+Serif+Armenian:wght@400;600;700&family=Noto+Sans+Armenian:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<title>Web Space Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Manrope:wght@400;700&family=Noto+Serif+Armenian:wght@600&family=Noto+Sans+Armenian:wght@400&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --fantasy:#F7F3ED;
-    --rose:#DBA1A2;
-    --vanilla:#EFD8D6;
-    --sand:#C2C6B9;
-    --tobago:#422B23;
-    --serif:'Playfair Display','Noto Serif Armenian',serif;
-    --sans:'Manrope','Noto Sans Armenian',sans-serif;
-  }
+  :root{--fantasy:#F7F3ED;--rose:#DBA1A2;--vanilla:#EFD8D6;--sand:#C2C6B9;--tobago:#422B23;
+        --serif:'Playfair Display','Noto Serif Armenian',serif;--sans:'Manrope','Noto Sans Armenian',sans-serif}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:var(--sans);background:var(--fantasy);color:var(--tobago);line-height:1.6;-webkit-font-smoothing:antialiased}
+  body{font-family:var(--sans);background:var(--fantasy);color:var(--tobago);line-height:1.6}
   .wrap{width:min(1140px,92%);margin-inline:auto}
-  section{padding:96px 0}
-  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
+  section{padding:90px 0}
+  h1,h2,h3{font-family:var(--serif);line-height:1.15}
   .kicker{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);font-weight:700;margin-bottom:14px}
-  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.visible{opacity:1;transform:none}
+  /* ✅ fail-safe: hidden ONLY when JS is running */
+  .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+  .js .reveal.visible{opacity:1;transform:none}
 
-  /* ---------- Header ---------- */
-  header{position:sticky;top:0;z-index:50;background:rgba(247,243,237,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(66,43,35,.08)}
+  header{position:sticky;top:0;z-index:50;background:rgba(247,243,237,.95);border-bottom:1px solid rgba(66,43,35,.08)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-  .logo{font-family:var(--serif);font-size:1.35rem;font-weight:700;text-decoration:none;color:var(--tobago)}
-  .logo span{font-weight:400;font-style:italic;color:var(--rose)}
-  .logo::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sand);margin-left:6px}
-  .menu{display:flex;gap:28px;list-style:none}
-  .menu a{text-decoration:none;color:var(--tobago);font-size:.9rem;font-weight:500;position:relative;padding:4px 0}
-  .menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--rose);transition:width .3s}
-  .menu a:hover::after{width:100%}
-  .lang{display:flex;gap:6px;background:var(--vanilla);border-radius:999px;padding:4px}
-  .lang button{border:none;background:transparent;font-family:var(--sans);font-weight:700;font-size:.78rem;letter-spacing:.06em;padding:7px 13px;border-radius:999px;cursor:pointer;color:var(--tobago);transition:.25s}
+  .logo{font-family:var(--serif);font-size:1.3rem;font-weight:600;text-decoration:none;color:var(--tobago)}
+  .logo span{font-style:italic;color:var(--rose)}
+  .menu{display:flex;gap:24px;list-style:none}
+  .menu a{text-decoration:none;color:var(--tobago);font-size:.9rem;font-weight:500}
+  .lang{display:flex;gap:4px;background:var(--vanilla);border-radius:999px;padding:4px}
+  .lang button{border:none;background:transparent;font-family:var(--sans);font-weight:700;font-size:.78rem;padding:7px 12px;border-radius:999px;cursor:pointer;color:var(--tobago)}
   .lang button.active{background:var(--tobago);color:var(--fantasy)}
-  .burger{display:none;background:none;border:none;font-size:1.6rem;color:var(--tobago);cursor:pointer}
+  .burger{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--tobago)}
 
-  /* ---------- Hero ---------- */
-  .hero{padding:110px 0 90px;position:relative;overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
-  .badge{display:inline-block;background:var(--sand);color:var(--tobago);font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:26px}
-  .hero h1{font-size:clamp(2.4rem,5vw,3.9rem);margin-bottom:22px}
+  .hero{padding:100px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+  .badge{display:inline-block;background:var(--sand);font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:24px}
+  .hero h1{font-size:clamp(2.3rem,5vw,3.8rem);margin-bottom:20px}
   .hero h1 em{font-style:italic;color:var(--rose)}
-  .hero p{font-size:1.1rem;max-width:520px;color:rgba(66,43,35,.78);margin-bottom:34px}
-  .cta-row{display:flex;gap:16px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:.92rem;padding:15px 30px;border-radius:999px;transition:.3s}
+  .hero p{font-size:1.05rem;max-width:500px;opacity:.8;margin-bottom:30px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:999px;transition:.3s}
   .btn-primary{background:var(--tobago);color:var(--fantasy)}
-  .btn-primary:hover{background:var(--rose);transform:translateY(-3px)}
+  .btn-primary:hover{background:var(--rose)}
   .btn-ghost{border:1.5px solid var(--tobago);color:var(--tobago)}
-  .btn-ghost:hover{background:var(--vanilla);transform:translateY(-3px)}
-  .hero-art{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:420px}
-  .hero-art div{border-radius:22px;transition:transform .5s}
-  .hero-art div:hover{transform:scale(1.04)}
-  .a1{background:var(--rose);grid-row:span 2}
-  .a2{background:var(--vanilla)}
-  .a3{background:var(--sand);grid-column:span 2}
-  .a2::after,.a3::after{content:"";display:block}
+  .hero-art{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:400px}
+  .hero-art div{border-radius:22px}
+  .a1{background:var(--rose);grid-row:span 2}.a2{background:var(--vanilla)}.a3{background:var(--sand);grid-column:span 2}
 
-  /* ---------- Services ---------- */
   .services{background:var(--vanilla)}
-  .sec-head{max-width:640px;margin-bottom:56px}
-  .sec-head h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
-  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
-  .card{background:var(--fantasy);border-radius:20px;padding:34px 28px;box-shadow:0 10px 30px rgba(66,43,35,.07);position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s}
-  .card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(66,43,35,.13)}
-  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--accent,var(--rose))}
-  .card .num{font-family:var(--serif);font-size:.95rem;color:var(--rose);letter-spacing:.2em;margin-bottom:14px}
-  .card h3{font-size:1.35rem;margin-bottom:12px}
-  .card p{font-size:.94rem;color:rgba(66,43,35,.75)}
+  .sec-head{max-width:640px;margin-bottom:50px}
+  .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .card{background:var(--fantasy);border-radius:20px;padding:32px 26px;box-shadow:0 10px 26px rgba(66,43,35,.07);border-top:5px solid var(--accent,var(--rose))}
+  .card .num{font-family:var(--serif);color:var(--rose);letter-spacing:.2em;margin-bottom:12px}
+  .card h3{font-size:1.3rem;margin-bottom:10px}
+  .card p{font-size:.92rem;opacity:.75}
 
-  /* ---------- Languages ---------- */
-  .langs{background:var(--fantasy);text-align:center}
-  .langs .sub{max-width:560px;margin:16px auto 48px;color:rgba(66,43,35,.75);font-size:1.05rem}
-  .chips{display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
-  .chip{min-width:210px;padding:30px 26px;border-radius:20px;transition:transform .35s}
-  .chip:hover{transform:translateY(-6px)}
-  .chip strong{display:block;font-family:var(--serif);font-size:1.5rem;margin-bottom:6px}
-  .chip span{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
-  .c-hy{background:var(--rose);color:var(--fantasy)}
-  .c-ru{background:var(--tobago);color:var(--fantasy)}
-  .c-en{background:var(--sand);color:var(--tobago)}
+  .langs{text-align:center}
+  .langs .sub{max-width:540px;margin:14px auto 44px;opacity:.75}
+  .chips{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+  .chip{min-width:200px;padding:28px;border-radius:20px}
+  .chip strong{display:block;font-family:var(--serif);font-size:1.4rem;margin-bottom:6px}
+  .chip span{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+  .c-hy{background:var(--rose);color:var(--fantasy)}.c-ru{background:var(--tobago);color:var(--fantasy)}.c-en{background:var(--sand);color:var(--tobago)}
 
-  /* ---------- About ---------- */
   .about{background:var(--sand)}
-  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-  .about h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:22px}
-  .about p{margin-bottom:16px;color:rgba(66,43,35,.85)}
-  .about-visual{display:flex;gap:16px;height:340px}
+  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  .about h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:20px}
+  .about p{margin-bottom:14px;opacity:.85}
+  .about-visual{display:flex;gap:14px;height:320px}
   .about-visual div{flex:1;border-radius:20px}
-  .b1{background:var(--fantasy)}
-  .b2{background:var(--rose);margin-top:40px}
-  .b3{background:var(--tobago);margin-top:80px}
+  .b1{background:var(--fantasy)}.b2{background:var(--rose);margin-top:40px}.b3{background:var(--tobago);margin-top:80px}
 
-  /* ---------- Process ---------- */
-  .process{background:var(--fantasy)}
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:50px}
-  .step{border-top:2px solid var(--rose);padding-top:22px}
-  .step .n{font-family:var(--serif);font-size:2.4rem;color:var(--rose);margin-bottom:10px}
-  .step h3{font-size:1.2rem;margin-bottom:10px}
-  .step p{font-size:.92rem;color:rgba(66,43,35,.75)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin-top:44px}
+  .step{border-top:2px solid var(--rose);padding-top:20px}
+  .step .n{font-family:var(--serif);font-size:2.2rem;color:var(--rose)}
+  .step h3{margin:8px 0}.step p{font-size:.9rem;opacity:.75}
 
-  /* ---------- Contact ---------- */
   .contact{background:var(--tobago);color:var(--fantasy);text-align:center}
   .contact .kicker{color:var(--vanilla)}
-  .contact h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:18px}
-  .contact p{color:rgba(247,243,237,.75);margin-bottom:36px;font-size:1.05rem}
-  .btn-ig{background:var(--rose);color:var(--fantasy);font-size:1rem}
-  .btn-ig:hover{background:var(--vanilla);color:var(--tobago);transform:translateY(-3px)}
-  .handle{margin-top:22px;font-size:.9rem;letter-spacing:.12em;color:var(--sand)}
-
-  footer{background:var(--tobago);color:rgba(247,243,237,.6);border-top:1px solid rgba(247,243,237,.12);padding:26px 0;text-align:center;font-size:.85rem}
+  .contact h2{font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:16px}
+  .contact p{opacity:.75;margin-bottom:32px}
+  .btn-ig{background:var(--rose);color:var(--fantasy)}
+  .btn-ig:hover{background:var(--vanilla);color:var(--tobago)}
+  .handle{margin-top:20px;font-size:.85rem;letter-spacing:.12em;color:var(--sand)}
+  footer{background:var(--tobago);color:rgba(247,243,237,.6);text-align:center;padding:24px;font-size:.85rem}
 
   @media(max-width:860px){
-    .menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--fantasy);flex-direction:column;padding:20px 6%;gap:16px;border-bottom:1px solid rgba(66,43,35,.1)}
+    .menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--fantasy);flex-direction:column;padding:20px 6%}
     .menu.open{display:flex}
     .burger{display:block}
     .hero .wrap,.about .wrap{grid-template-columns:1fr}
-    .hero-art{height:300px}
-    .about-visual{height:240px}
-    section{padding:70px 0}
+    .hero-art{height:280px}
   }
 </style>
 </head>
@@ -138,16 +102,13 @@
       <li><a href="#services" data-i18n="nav.services">Services</a></li>
       <li><a href="#languages" data-i18n="nav.languages">Languages</a></li>
       <li><a href="#about" data-i18n="nav.about">About</a></li>
-      <li><a href="#process" data-i18n="nav.process">Process</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
-    <div style="display:flex;align-items:center;gap:14px">
-      <div class="lang" role="group" aria-label="Language">
-        <button data-lang="hy">HY</button>
-        <button data-lang="ru">RU</button>
-        <button data-lang="en" class="active">EN</button>
+    <div style="display:flex;align-items:center;gap:12px">
+      <div class="lang">
+        <button data-lang="hy">HY</button><button data-lang="ru">RU</button><button data-lang="en" class="active">EN</button>
       </div>
-      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <button class="burger" id="burger">☰</button>
     </div>
   </div>
 </header>
@@ -156,46 +117,25 @@
   <div class="wrap">
     <div>
       <span class="badge" data-i18n="hero.badge">Web Design · Shopify · Trilingual</span>
-      <h1><span data-i18n="hero.t1">We create</span> <em data-i18n="hero.t2">web spaces</em><br><span data-i18n="hero.t3">that grow your business</span></h1>
-      <p data-i18n="hero.sub">Corporate websites, Shopify pages and online stores, landing pages — in Armenian, Russian and English.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://www.instagram.com/web.space.studio/" target="_blank" rel="noopener" data-i18n="hero.cta1">Start a project</a>
+      <h1><span data-i18n="hero.t1">We create</span> <em data-i18n="hero.t2">web spaces</em> <span data-i18n="hero.t3">that grow your business</span></h1>
+      <p data-i18n="hero.sub">Websites, Shopify pages, online stores and landing pages — in Armenian, Russian and English.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="https://www.instagram.com/web.space.studio/" target="_blank" data-i18n="hero.cta1">Start a project</a>
         <a class="btn btn-ghost" href="#services" data-i18n="hero.cta2">See services</a>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="a1"></div><div class="a2"></div><div class="a3"></div>
-    </div>
+    <div class="hero-art"><div class="a1"></div><div class="a2"></div><div class="a3"></div></div>
   </div>
 </section>
 
 <section class="services" id="services">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker" data-i18n="services.kicker">Services</p>
-      <h2 data-i18n="services.title">What we create for you</h2>
-    </div>
+    <div class="sec-head reveal"><p class="kicker" data-i18n="services.kicker">Services</p><h2 data-i18n="services.title">What we create for you</h2></div>
     <div class="grid4">
-      <article class="card reveal" style="--accent:var(--rose)">
-        <div class="num">01</div>
-        <h3 data-i18n="s1.title">Custom Websites</h3>
-        <p data-i18n="s1.desc">Beautiful, fast, responsive websites tailored to your brand.</p>
-      </article>
-      <article class="card reveal" style="--accent:var(--sand)">
-        <div class="num">02</div>
-        <h3 data-i18n="s2.title">Shopify Pages</h3>
-        <p data-i18n="s2.desc">Conversion-focused product pages and storefronts on Shopify.</p>
-      </article>
-      <article class="card reveal" style="--accent:var(--tobago)">
-        <div class="num">03</div>
-        <h3 data-i18n="s3.title">Shopify Online Stores</h3>
-        <p data-i18n="s3.desc">End-to-end e-commerce: setup, design, products, payments, launch.</p>
-      </article>
-      <article class="card reveal" style="--accent:var(--vanilla)">
-        <div class="num">04</div>
-        <h3 data-i18n="s4.title">Landing Pages</h3>
-        <p data-i18n="s4.desc">High-converting one-page sites for launches, ads and campaigns.</p>
-      </article>
+      <article class="card reveal" style="--accent:var(--rose)"><div class="num">01</div><h3 data-i18n="s1.title">Custom Websites</h3><p data-i18n="s1.desc">Beautiful, fast, responsive websites for your brand.</p></article>
+      <article class="card reveal" style="--accent:var(--sand)"><div class="num">02</div><h3 data-i18n="s2.title">Shopify Pages</h3><p data-i18n="s2.desc">Conversion-focused product pages on Shopify.</p></article>
+      <article class="card reveal" style="--accent:var(--tobago)"><div class="num">03</div><h3 data-i18n="s3.title">Shopify Online Stores</h3><p data-i18n="s3.desc">Full e-commerce: setup, design, products, payments, launch.</p></article>
+      <article class="card reveal" style="--accent:var(--vanilla)"><div class="num">04</div><h3 data-i18n="s4.title">Landing Pages</h3><p data-i18n="s4.desc">High-converting one-page sites for ads and campaigns.</p></article>
     </div>
   </div>
 </section>
@@ -204,7 +144,7 @@
   <div class="wrap reveal">
     <p class="kicker" data-i18n="langs.kicker">Languages</p>
     <h2 data-i18n="langs.title">Trilingual in every project</h2>
-    <p class="sub" data-i18n="langs.sub">Your content ships in Armenian, Russian and English — ready for your audience from day one.</p>
+    <p class="sub" data-i18n="langs.sub">Your content ships in Armenian, Russian and English from day one.</p>
     <div class="chips">
       <div class="chip c-hy"><strong>ՀԱՅԵՐԵՆ</strong><span>Armenian</span></div>
       <div class="chip c-ru"><strong>РУССКИЙ</strong><span>Russian</span></div>
@@ -217,22 +157,17 @@
   <div class="wrap">
     <div class="reveal">
       <p class="kicker" data-i18n="about.kicker">About</p>
-      <h2 data-i18n="about.title">A small studio with a big focus on detail</h2>
-      <p data-i18n="about.p1">Web Space Studio designs and develops modern websites and Shopify stores. We care about typography, speed and the small details that make a brand feel premium.</p>
-      <p data-i18n="about.p2">Every project is delivered in three languages — Armenian, Russian and English — so your business speaks to every customer.</p>
+      <h2 data-i18n="about.title">A small studio with big attention to detail</h2>
+      <p data-i18n="about.p1">Web Space Studio designs and develops modern websites and Shopify stores with focus on typography, speed and premium details.</p>
+      <p data-i18n="about.p2">Every project is delivered in three languages — Armenian, Russian and English.</p>
     </div>
-    <div class="about-visual reveal" aria-hidden="true">
-      <div class="b1"></div><div class="b2"></div><div class="b3"></div>
-    </div>
+    <div class="about-visual reveal"><div class="b1"></div><div class="b2"></div><div class="b3"></div></div>
   </div>
 </section>
 
-<section class="process" id="process">
+<section id="process">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker" data-i18n="process.kicker">Process</p>
-      <h2 data-i18n="process.title">How we work</h2>
-    </div>
+    <div class="sec-head reveal"><p class="kicker" data-i18n="process.kicker">Process</p><h2 data-i18n="process.title">How we work</h2></div>
     <div class="steps">
       <div class="step reveal"><div class="n">01</div><h3 data-i18n="p1.t">Discover</h3><p data-i18n="p1.d">We learn your brand, goals and audience.</p></div>
       <div class="step reveal"><div class="n">02</div><h3 data-i18n="p2.t">Design</h3><p data-i18n="p2.d">Wireframes and polished UI in your palette.</p></div>
@@ -247,114 +182,32 @@
     <p class="kicker" data-i18n="contact.kicker">Contact</p>
     <h2 data-i18n="contact.title">Let's build something beautiful</h2>
     <p data-i18n="contact.sub">Tell us about your idea — we reply within a day.</p>
-    <a class="btn btn-ig" href="https://www.instagram.com/web.space.studio/" target="_blank" rel="noopener">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    <a class="btn btn-ig" href="https://www.instagram.com/web.space.studio/" target="_blank">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
       <span data-i18n="contact.btn">Message us on Instagram</span>
     </a>
     <p class="handle">@web.space.studio</p>
   </div>
 </section>
 
-<footer>
-  <div class="wrap"><p data-i18n="footer.rights">© 2026 Web Space Studio. All rights reserved.</p></div>
-</footer>
+<footer><p data-i18n="footer.rights">© 2026 Web Space Studio. All rights reserved.</p></footer>
 
 <script>
-const I18N = {
-  en:{
-    "nav.services":"Services","nav.languages":"Languages","nav.about":"About","nav.process":"Process","nav.contact":"Contact",
-    "hero.badge":"Web Design · Shopify · Trilingual",
-    "hero.t1":"We create","hero.t2":"web spaces","hero.t3":"that grow your business",
-    "hero.sub":"Corporate websites, Shopify pages and online stores, landing pages — in Armenian, Russian and English.",
-    "hero.cta1":"Start a project","hero.cta2":"See services",
-    "services.kicker":"Services","services.title":"What we create for you",
-    "s1.title":"Custom Websites","s1.desc":"Beautiful, fast, responsive websites tailored to your brand.",
-    "s2.title":"Shopify Pages","s2.desc":"Conversion-focused product pages and storefronts on Shopify.",
-    "s3.title":"Shopify Online Stores","s3.desc":"End-to-end e-commerce: setup, design, products, payments, launch.",
-    "s4.title":"Landing Pages","s4.desc":"High-converting one-page sites for launches, ads and campaigns.",
-    "langs.kicker":"Languages","langs.title":"Trilingual in every project",
-    "langs.sub":"Your content ships in Armenian, Russian and English — ready for your audience from day one.",
-    "about.kicker":"About","about.title":"A small studio with a big focus on detail",
-    "about.p1":"Web Space Studio designs and develops modern websites and Shopify stores. We care about typography, speed and the small details that make a brand feel premium.",
-    "about.p2":"Every project is delivered in three languages — Armenian, Russian and English — so your business speaks to every customer.",
-    "process.kicker":"Process","process.title":"How we work",
-    "p1.t":"Discover","p1.d":"We learn your brand, goals and audience.",
-    "p2.t":"Design","p2.d":"Wireframes and polished UI in your palette.",
-    "p3.t":"Build","p3.d":"Clean front-end and Shopify development.",
-    "p4.t":"Launch","p4.d":"Testing, translation, and going live.",
-    "contact.kicker":"Contact","contact.title":"Let's build something beautiful",
-    "contact.sub":"Tell us about your idea — we reply within a day.","contact.btn":"Message us on Instagram",
-    "footer.rights":"© 2026 Web Space Studio. All rights reserved."
-  },
-  ru:{
-    "nav.services":"Услуги","nav.languages":"Языки","nav.about":"О студии","nav.process":"Процесс","nav.contact":"Контакты",
-    "hero.badge":"Веб-дизайн · Shopify · Три языка",
-    "hero.t1":"Мы создаём","hero.t2":"цифровые пространства","hero.t3":"которые развивают ваш бизнес",
-    "hero.sub":"Корпоративные сайты, страницы и магазины на Shopify, лендинги — на армянском, русском и английском.",
-    "hero.cta1":"Начать проект","hero.cta2":"Наши услуги",
-    "services.kicker":"Услуги","services.title":"Что мы создаём для вас",
-    "s1.title":"Сайты под ключ","s1.desc":"Красивые, быстрые и адаптивные сайты в стиле вашего бренда.",
-    "s2.title":"Shopify-страницы","s2.desc":"Продающие страницы товаров и витрины на базе Shopify.",
-    "s3.title":"Shopify интернет-магазины","s3.desc":"E-commerce под ключ: настройка, дизайн, товары, платежи, запуск.",
-    "s4.title":"Лендинги","s4.desc":"Одностраничные сайты с высокой конверсией для рекламных кампаний.",
-    "langs.kicker":"Языки","langs.title":"Три языка в каждом проекте",
-    "langs.sub":"Контент сразу на армянском, русском и английском — готов к вашей аудитории с первого дня.",
-    "about.kicker":"О студии","about.title":"Небольшая студия с большим вниманием к деталям",
-    "about.p1":"Web Space Studio проектирует и разрабатывает современные сайты и магазины на Shopify. Мы следим за типографикой, скоростью и деталями, которые делают бренд премиальным.",
-    "about.p2":"Каждый проект сдаётся на трёх языках — армянском, русском и английском — чтобы ваш бизнес говорил с каждым клиентом.",
-    "process.kicker":"Процесс","process.title":"Как мы работаем",
-    "p1.t":"Знакомство","p1.d":"Изучаем ваш бренд, цели и аудиторию.",
-    "p2.t":"Дизайн","p2.d":"Прототипы и готовый UI в вашей палитре.",
-    "p3.t":"Разработка","p3.d":"Чистая вёрстка и Shopify-разработка.",
-    "p4.t":"Запуск","p4.d":"Тесты, переводы и публикация.",
-    "contact.kicker":"Контакты","contact.title":"Давайте создадим что-то красивое",
-    "contact.sub":"Расскажите о вашей идее — ответим в течение дня.","contact.btn":"Написать в Instagram",
-    "footer.rights":"© 2026 Web Space Studio. Все права защищены."
-  },
-  hy:{
-    "nav.services":"Ծառայություններ","nav.languages":"Լեզուներ","nav.about":"Մեր մասին","nav.process":"Գործընթաց","nav.contact":"Կապ",
-    "hero.badge":"Վեբ դիզայն · Shopify · Երեք լեզու",
-    "hero.t1":"Մենք ստեղծում ենք","hero.t2":"թվային տարածքներ","hero.t3":"որոնք զարգացնում են Ձեր բիզնեսը",
-    "hero.sub":"Կորպորատիվ կայքեր, Shopify էջեր և առցանց խանութներ, լենդինգներ — հայերեն, ռուսերեն և անգլերեն։",
-    "hero.cta1":"Սկսել նախագիծ","hero.cta2":"Ծառայություններ",
-    "services.kicker":"Ծառայություններ","services.title":"Ինչ ենք ստեղծում Ձեզ համար",
-    "s1.title":"Անհատական կայքեր","s1.desc":"Գեղեցիկ, արագ և ադապտիվ կայքեր՝ ըստ Ձեր բրենդի ոճի։",
-    "s2.title":"Shopify էջեր","s2.desc":"Վաճառք բերող ապրանքի էջեր և վիտրիններ Shopify-ի վրա։",
-    "s3.title":"Shopify առցանց խանութներ","s3.desc":"E-commerce ամբողջությամբ. կարգավորում, դիզայն, ապրանքներ, վճարումներ, մեկնարկ։",
-    "s4.title":"Լենդինգ էջեր","s4.desc":"Բարձր կոնվերսիայով մեկ էջանոց կայքեր գովազդային արշավների համար։",
-    "langs.kicker":"Լեզուներ","langs.title":"Երեք լեզու յուրաքանչյուր նախագծում",
-    "langs.sub":"Բովանդակությունը անմիջապես հայերեն, ռուսերեն և անգլերեն — պատրաստ Ձեր լսարանի համար առաջին օրվանից։",
-    "about.kicker":"Մեր մասին","about.title":"Փոքրիկ ստուդիա՝ մեծ ուշադրությամբ մանրուքներին",
-    "about.p1":"Web Space Studio-ը նախագծում և մշակում է ժամանակակից կայքեր և Shopify խանութներ։ Մենք հետևում ենք տիպոգրաֆիկային, արագությանը և մանրուքներին, որոնք բրենդը դարձնում են պրեմիում։",
-    "about.p2":"Յուրաքանչյուր նախագիծ հանձնվում է երեք լեզուներով — հայերեն, ռուսերեն և անգլերեն — որպեսզի Ձեր բիզնեսը խոսի յուրաքանչյուր հաճախորդի հետ։",
-    "process.kicker":"Գործընթաց","process.title":"Ինչպես ենք աշխատում",
-    "p1.t":"Ծանոթություն","p1.d":"Ծանոթանում ենք Ձեր բրենդի, նպատակների և լսարանի հետ։",
-    "p2.t":"Դիզայն","p2.d":"Նախագծեր և պատրաստի UI՝ Ձեր գույնային պալիտրայով։",
-    "p3.t":"Մշակում","p3.d":"Մաքուր վերջնամշակում և Shopify մշակում։",
-    "p4.t":"Մեկնարկ","p4.d":"Թեստավորում, թարգմանություններ և հրապարակում։",
-    "contact.kicker":"Կապ","contact.title":"Եկեք ստեղծենք գեղեցիկը",
-    "contact.sub":"Պատմեք Ձեր գաղափարի մասին — կպատասխանենք մեկ օրվա ընթացքում։","contact.btn":"Գրել մեզ Instagram-ում",
-    "footer.rights":"© 2026 Web Space Studio. Բոլոր իրավունքները պաշտպանված են։"
-  }
+const I18N={
+en:{"nav.services":"Services","nav.languages":"Languages","nav.about":"About","nav.contact":"Contact","hero.badge":"Web Design · Shopify · Trilingual","hero.t1":"We create","hero.t2":"web spaces","hero.t3":"that grow your business","hero.sub":"Websites, Shopify pages, online stores and landing pages — in Armenian, Russian and English.","hero.cta1":"Start a project","hero.cta2":"See services","services.kicker":"Services","services.title":"What we create for you","s1.title":"Custom Websites","s1.desc":"Beautiful, fast, responsive websites for your brand.","s2.title":"Shopify Pages","s2.desc":"Conversion-focused product pages on Shopify.","s3.title":"Shopify Online Stores","s3.desc":"Full e-commerce: setup, design, products, payments, launch.","s4.title":"Landing Pages","s4.desc":"High-converting one-page sites for ads and campaigns.","langs.kicker":"Languages","langs.title":"Trilingual in every project","langs.sub":"Your content ships in Armenian, Russian and English from day one.","about.kicker":"About","about.title":"A small studio with big attention to detail","about.p1":"Web Space Studio designs and develops modern websites and Shopify stores with focus on typography, speed and premium details.","about.p2":"Every project is delivered in three languages — Armenian, Russian and English.","process.kicker":"Process","process.title":"How we work","p1.t":"Discover","p1.d":"We learn your brand, goals and audience.","p2.t":"Design","p2.d":"Wireframes and polished UI in your palette.","p3.t":"Build","p3.d":"Clean front-end and Shopify development.","p4.t":"Launch","p4.d":"Testing, translation, and going live.","contact.kicker":"Contact","contact.title":"Let's build something beautiful","contact.sub":"Tell us about your idea — we reply within a day.","contact.btn":"Message us on Instagram","footer.rights":"© 2026 Web Space Studio. All rights reserved."},
+ru:{"nav.services":"Услуги","nav.languages":"Языки","nav.about":"О студии","nav.contact":"Контакты","hero.badge":"Веб-дизайн · Shopify · Три языка","hero.t1":"Мы создаём","hero.t2":"цифровые пространства","hero.t3":"которые развивают ваш бизнес","hero.sub":"Сайты, страницы и магазины на Shopify, лендинги — на армянском, русском и английском.","hero.cta1":"Начать проект","hero.cta2":"Наши услуги","services.kicker":"Услуги","services.title":"Что мы создаём для вас","s1.title":"Сайты под ключ","s1.desc":"Красивые, быстрые и адаптивные сайты в стиле вашего бренда.","s2.title":"Shopify-страницы","s2.desc":"Продающие страницы товаров на базе Shopify.","s3.title":"Shopify интернет-магазины","s3.desc":"E-commerce под ключ: настройка, дизайн, товары, платежи, запуск.","s4.title":"Лендинги","s4.desc":"Одностраничные сайты с высокой конверсией для рекламы.","langs.kicker":"Языки","langs.title":"Три языка в каждом проекте","langs.sub":"Контент сразу на армянском, русском и английском.","about.kicker":"О студии","about.title":"Небольшая студия с большим вниманием к деталям","about.p1":"Web Space Studio проектирует и разрабатывает современные сайты и магазины на Shopify.","about.p2":"Каждый проект сдаётся на трёх языках — армянском, русском и английском.","process.kicker":"Процесс","process.title":"Как мы работаем","p1.t":"Знакомство","p1.d":"Изучаем ваш бренд, цели и аудиторию.","p2.t":"Дизайн","p2.d":"Прототипы и готовый UI в вашей палитре.","p3.t":"Разработка","p3.d":"Чистая вёрстка и Shopify-разработка.","p4.t":"Запуск","p4.d":"Тесты, переводы и публикация.","contact.kicker":"Контакты","contact.title":"Давайте создадим что-то красивое","contact.sub":"Расскажите о вашей идее — ответим в течение дня.","contact.btn":"Написать в Instagram","footer.rights":"© 2026 Web Space Studio. Все права защищены."},
+hy:{"nav.services":"Ծառայություններ","nav.languages":"Լեզուներ","nav.about":"Մեր մասին","nav.contact":"Կապ","hero.badge":"Վեբ դիզայն · Shopify · Երեք լեզու","hero.t1":"Մենք ստեղծում ենք","hero.t2":"թվային տարածքներ","hero.t3":"որոնք զարգացնում են Ձեր բիզնեսը","hero.sub":"Կայքեր, Shopify էջեր և առցանց խանութներ, լենդինգներ — հայերեն, ռուսերեն և անգլերեն։","hero.cta1":"Սկսել նախագիծ","hero.cta2":"Ծառայություններ","services.kicker":"Ծառայություններ","services.title":"Ինչ ենք ստեղծում Ձեզ համար","s1.title":"Անհատական կայքեր","s1.desc":"Գեղեցիկ, արագ և ադապտիվ կայքեր՝ ըստ Ձեր բրենդի։","s2.title":"Shopify էջեր","s2.desc":"Վաճառք բերող ապրանքի էջեր Shopify-ի վրա։","s3.title":"Shopify առցանց խանութներ","s3.desc":"E-commerce ամբողջությամբ. կարգավորում, դիզայն, մեկնարկ։","s4.title":"Լենդինգ էջեր","s4.desc":"Բարձր կոնվերսիայով մեկ էջանոց կայքեր գովազդի համար։","langs.kicker":"Լեզուներ","langs.title":"Երեք լեզու յուրաքանչյուր նախագծում","langs.sub":"Բովանդակությունը հայերեն, ռուսերեն և անգլերեն։","about.kicker":"Մեր մասին","about.title":"Փոքրիկ ստուդիա՝ մեծ ուշադրությամբ մանրուքներին","about.p1":"Web Space Studio-ը նախագծում և մշակում է ժամանակակից կայքեր և Shopify խանութներ։","about.p2":"Յուրաքանչյուր նախագիծ հանձնվում է երեք լեզուներով։","process.kicker":"Գործընթաց","process.title":"Ինչպես ենք աշխատում","p1.t":"Ծանոթություն","p1.d":"Ծանոթանում ենք Ձեր բրենդի և նպատակների հետ։","p2.t":"Դիզայն","p2.d":"Նախագծեր և պատրաստի UI՝ Ձեր պալիտրայով։","p3.t":"Մշակում","p3.d":"Մաքուր վերջնամշակում և Shopify մշակում։","p4.t":"Մեկնարկ","p4.d":"Թեստավորում, թարգմանություններ և հրապարակում։","contact.kicker":"Կապ","contact.title":"Եկեք ստեղծենք գեղեցիկը","contact.sub":"Պատմեք Ձեր գաղափարի մասին — կպատասխանենք մեկ օրվա ընթացքում։","contact.btn":"Գրել մեզ Instagram-ում","footer.rights":"© 2026 Web Space Studio. Բոլոր իրավունքները պաշտպանված են։"}
 };
-
-function setLang(lang){
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const key=el.getAttribute('data-i18n');
-    if(I18N[lang] && I18N[lang][key]) el.textContent=I18N[lang][key];
-  });
-  document.documentElement.lang=lang==='hy'?'hy':lang;
-  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
-  localStorage.setItem('ws-lang',lang);
+function setLang(l){
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(I18N[l]&&I18N[l][k])el.textContent=I18N[l][k];});
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));
 }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-setLang(localStorage.getItem('ws-lang')||'en');
-
 document.getElementById('burger').addEventListener('click',()=>document.getElementById('menu').classList.toggle('open'));
-document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
-
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));}
 </script>
 </body>
 </html>
