@@ -42,7 +42,8 @@
   .badge{display:inline-block;background:var(--sand);font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:24px}
   .hero h1{font-size:clamp(2.3rem,5vw,3.8rem);margin-bottom:20px}
   .hero h1 em{font-style:italic;color:var(--rose)}
-  .hero p{font-size:1.05rem;max-width:500px;opacity:.8;margin-bottom:30px}
+  .hero p{font-size:1.05rem;max-width:540px;opacity:.8;margin-bottom:14px}
+  .hero-tagline{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:1.1rem;margin-top:22px}
   .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:999px;transition:.3s}
   .btn-primary{background:var(--tobago);color:var(--fantasy)}
   .btn-primary:hover{background:var(--rose)}
@@ -52,8 +53,9 @@
   .a1{background:var(--rose);grid-row:span 2}.a2{background:var(--vanilla)}.a3{background:var(--sand);grid-column:span 2}
 
   .services{background:var(--vanilla)}
-  .sec-head{max-width:640px;margin-bottom:50px}
-  .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+  .sec-head{max-width:680px;margin-bottom:50px}
+  .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:14px}
+  .sec-head .sub{font-size:1.02rem;opacity:.8;max-width:560px}
   .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
   .card{background:var(--fantasy);border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(61,46,44,.07);border-top:5px solid var(--accent,var(--rose));transition:transform .35s}
   .card:hover{transform:translateY(-8px)}
@@ -69,6 +71,7 @@
   .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
   .about h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:20px}
   .about p{margin-bottom:14px;opacity:.85}
+  .about-tagline{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:1.15rem;margin-top:22px}
   .about-visual{display:flex;gap:14px;height:320px}
   .about-visual div{flex:1;border-radius:20px}
   .b1{background:var(--fantasy)}.b2{background:var(--rose);margin-top:40px}.b3{background:var(--tobago);margin-top:80px}
@@ -125,9 +128,11 @@
   <div class="wrap">
     <div>
       <span class="badge" data-i18n="hero.badge">Web Design · Shopify</span>
-      <h1><span data-i18n="hero.t1">We create</span> <em data-i18n="hero.t2">web spaces</em> <span data-i18n="hero.t3">that grow your business</span></h1>
-      <p data-i18n="hero.sub">Websites, Shopify stores, landing pages and redesigns.</p>
-      <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <h1><span data-i18n="hero.t1">We turn ideas into</span> <em data-i18n="hero.t2">beautiful digital experiences</em></h1>
+      <p data-i18n="hero.sub">We create modern, stylish and functional websites that bring your brand to life.</p>
+      <p data-i18n="hero.sub2">From Shopify stores to personalized websites and landing pages, every project is designed with attention to detail, creativity and purpose.</p>
+      <p class="hero-tagline" data-i18n="hero.tagline">Your vision. Our creativity.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:26px">
         <a class="btn btn-primary" href="https://www.instagram.com/web.space.studio/" target="_blank" data-i18n="hero.cta1">Start a project</a>
         <a class="btn btn-ghost" href="#services" data-i18n="hero.cta2">See services</a>
       </div>
@@ -138,50 +143,54 @@
 
 <section class="services" id="services">
   <div class="wrap">
-    <div class="sec-head reveal"><p class="kicker" data-i18n="services.kicker">Services</p><h2 data-i18n="services.title">What we create for you</h2></div>
+    <div class="sec-head reveal">
+      <p class="kicker" data-i18n="services.kicker">What We Do</p>
+      <h2 data-i18n="services.title">Websites designed to make an impression</h2>
+      <p class="sub" data-i18n="services.sub">Whether you're starting a new business, refreshing your existing website or building your personal brand, we create digital experiences tailored to your needs.</p>
+    </div>
     <div class="grid4">
 
       <article class="card reveal" style="--accent:var(--rose)">
         <div class="card-image">
-          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/4-As5UaK7VDLg4lmKaBiBHjusqzdDhDcEzA4GffugKUANY4JESx3D04lF1DxXIhR1uq6aOqZ96Jibi7qzBbk9WHpt7g1yQlyrB4W8JRHCq21yHCJXnhyXITZdfFn-zVo8FbneLconp1Ew67u1kQs4vj5XUNeEMHPIzNTGeejhY3EsZGv5ys6rRg.jpg?v=1797863870" alt="Custom Websites">
+          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/VxBpIV14A8SoXnG9I_b7pxR8rRbR_yHLESjEyfUq_rrNqqLpprZpsZ2c0mwr-RFMSSxiuCZgM9hKgYaQAS-gv3cy-Kr9TpxmBVZ8S9IBJHzEyLPhxCrrzbPGiyaS-rKb_Dqw-popY2DC0tvnjvXLkn0thZxx4qzbVCGpll_Z75w7lDgJIxgNxVd.jpg?v=1797863982" alt="Shopify Store Creation">
         </div>
         <div class="card-body">
           <div class="num">01</div>
-          <h3 data-i18n="s1.title">Custom Websites</h3>
-          <p data-i18n="s1.desc">Beautiful, fast, responsive websites for your brand.</p>
+          <h3 data-i18n="s1.title">Shopify Store Creation</h3>
+          <p data-i18n="s1.desc">Full e-commerce setup: design, products, payments and launch.</p>
         </div>
       </article>
 
       <article class="card reveal" style="--accent:var(--sand)">
         <div class="card-image">
-          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/VxBpIV14A8SoXnG9I_b7pxR8rRbR_yHLESjEyfUq_rrNqqLpprZpsZ2c0mwr-RFMSSxiuCZgM9hKgYaQAS-gv3cy-Kr9TpxmBVZ8S9IBJHzEyLPhxCrrzbPGiyaS-rKb_Dqw-popY2DC0tvnjvXLkn0thZxx4qzbVCGpll_Z75w7lDgJIxgNxVd.jpg?v=1797863982" alt="Shopify Online Stores">
+          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/Screenshot_2026-12-21_at_19.11.32.png?v=1797865962" alt="Shopify Redesign">
         </div>
         <div class="card-body">
           <div class="num">02</div>
-          <h3 data-i18n="s2.title">Shopify Online Stores</h3>
-          <p data-i18n="s2.desc">Full e-commerce: setup, design, products, payments, launch.</p>
+          <h3 data-i18n="s2.title">Shopify Redesign & Updates</h3>
+          <p data-i18n="s2.desc">Improving the design and appearance of existing stores — modern look, better UX.</p>
         </div>
       </article>
 
       <article class="card reveal" style="--accent:var(--tobago)">
         <div class="card-image">
-          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/1bjNFGJ-iw5DWBZJBSP6cdpxXYy0wLsvN-DOtsHzxSXb0WbsIWMZtvc-uypdpdHOJvq_pUDikbxdbilPKd1VIx70Z20vP2HxQle5xi9nRutBeAeob4WvNz6qENT_e2Sz24HZjYI2cX5BUcv90yqDev0_08mf8CMS5_wDLYafjHgI0IYFfvB9-yv.jpg?v=1797863942" alt="Landing Pages">
+          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/4-As5UaK7VDLg4lmKaBiBHjusqzdDhDcEzA4GffugKUANY4JESx3D04lF1DxXIhR1uq6aOqZ96Jibi7qzBbk9WHpt7g1yQlyrB4W8JRHCq21yHCJXnhyXITZdfFn-zVo8FbneLconp1Ew67u1kQs4vj5XUNeEMHPIzNTGeejhY3EsZGv5ys6rRg.jpg?v=1797863870" alt="Personal Websites">
         </div>
         <div class="card-body">
           <div class="num">03</div>
-          <h3 data-i18n="s3.title">Landing Pages</h3>
-          <p data-i18n="s3.desc">High-converting one-page sites for ads and campaigns.</p>
+          <h3 data-i18n="s3.title">Personal Websites</h3>
+          <p data-i18n="s3.desc">Beautiful, fast, responsive websites tailored to your personal brand.</p>
         </div>
       </article>
 
       <article class="card reveal" style="--accent:var(--vanilla)">
         <div class="card-image">
-          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/Screenshot_2026-12-21_at_19.11.32.png?v=1797865962" alt="Website Redesign">
+          <img src="https://cdn.shopify.com/s/files/1/0791/8852/5209/files/1bjNFGJ-iw5DWBZJBSP6cdpxXYy0wLsvN-DOtsHzxSXb0WbsIWMZtvc-uypdpdHOJvq_pUDikbxdbilPKd1VIx70Z20vP2HxQle5xi9nRutBeAeob4WvNz6qENT_e2Sz24HZjYI2cX5BUcv90yqDev0_08mf8CMS5_wDLYafjHgI0IYFfvB9-yv.jpg?v=1797863942" alt="Landing Page Design">
         </div>
         <div class="card-body">
           <div class="num">04</div>
-          <h3 data-i18n="s4.title">Website Redesign</h3>
-          <p data-i18n="s4.desc">Improving the design and appearance of existing websites — modern look, better UX, faster performance.</p>
+          <h3 data-i18n="s4.title">Landing Page Design</h3>
+          <p data-i18n="s4.desc">High-converting one-page sites for ads, launches and campaigns.</p>
         </div>
       </article>
 
@@ -192,10 +201,11 @@
 <section class="about" id="about">
   <div class="wrap">
     <div class="reveal">
-      <p class="kicker" data-i18n="about.kicker">About</p>
-      <h2 data-i18n="about.title">A small studio with big attention to detail</h2>
-      <p data-i18n="about.p1">Web Space Studio designs and develops modern websites and Shopify stores with focus on typography, speed and premium details.</p>
-      <p data-i18n="about.p2">Every project is delivered in three languages — Armenian, Russian and English.</p>
+      <p class="kicker" data-i18n="about.kicker">A Little About Us</p>
+      <h2 data-i18n="about.title">We believe every brand deserves a unique digital presence</h2>
+      <p data-i18n="about.p1">At Web Space Studio, we create thoughtfully designed websites that combine aesthetics, functionality and simplicity.</p>
+      <p data-i18n="about.p2">Our goal is to turn your ideas into beautiful online experiences that reflect your brand and connect with your audience.</p>
+      <p class="about-tagline" data-i18n="about.tagline">Let's create something meaningful together.</p>
     </div>
     <div class="about-visual reveal"><div class="b1"></div><div class="b2"></div><div class="b3"></div></div>
   </div>
@@ -240,9 +250,99 @@
 
 <script>
 const I18N={
-en:{"nav.services":"Services","nav.about":"About","nav.contact":"Contact","hero.badge":"Web Design · Shopify","hero.t1":"We create","hero.t2":"web spaces","hero.t3":"that grow your business","hero.sub":"Websites, Shopify stores, landing pages and redesigns.","hero.cta1":"Start a project","hero.cta2":"See services","services.kicker":"Services","services.title":"What we create for you","s1.title":"Custom Websites","s1.desc":"Beautiful, fast, responsive websites for your brand.","s2.title":"Shopify Online Stores","s2.desc":"Full e-commerce: setup, design, products, payments, launch.","s3.title":"Landing Pages","s3.desc":"High-converting one-page sites for ads and campaigns.","s4.title":"Website Redesign","s4.desc":"Improving the design and appearance of existing websites — modern look, better UX, faster performance.","about.kicker":"About","about.title":"A small studio with big attention to detail","about.p1":"Web Space Studio designs and develops modern websites and Shopify stores with focus on typography, speed and premium details.","about.p2":"Every project is delivered in three languages — Armenian, Russian and English.","process.kicker":"Process","process.title":"How we work","p1.t":"Discover","p1.d":"We learn your brand, goals and audience.","p2.t":"Design","p2.d":"Wireframes and polished UI in your palette.","p3.t":"Build","p3.d":"Clean front-end and Shopify development.","p4.t":"Launch","p4.d":"Testing, translation, and going live.","contact.kicker":"Contact","contact.title":"Let's build something beautiful","contact.sub":"Tell us about your idea — we reply within a day.","contact.btn":"Message us on Instagram","contact.mailbtn":"Write us an email","contact.email":"wwebspacestudio@gmail.com","footer.rights":"© 2026 Web Space Studio. All rights reserved."},
-ru:{"nav.services":"Услуги","nav.about":"О студии","nav.contact":"Контакты","hero.badge":"Веб-дизайн · Shopify","hero.t1":"Мы создаём","hero.t2":"цифровые пространства","hero.t3":"которые развивают ваш бизнес","hero.sub":"Сайты, магазины на Shopify, лендинги и редизайн.","hero.cta1":"Начать проект","hero.cta2":"Наши услуги","services.kicker":"Услуги","services.title":"Что мы создаём для вас","s1.title":"Сайты под ключ","s1.desc":"Красивые, быстрые и адаптивные сайты в стиле вашего бренда.","s2.title":"Shopify интернет-магазины","s2.desc":"E-commerce под ключ: настройка, дизайн, товары, платежи, запуск.","s3.title":"Лендинги","s3.desc":"Одностраничные сайты с высокой конверсией для рекламы.","s4.title":"Редизайн сайтов","s4.desc":"Улучшение дизайна и внешнего вида существующих сайтов: современный вид, удобство, скорость.","about.kicker":"О студии","about.title":"Небольшая студия с большим вниманием к деталям","about.p1":"Web Space Studio проектирует и разрабатывает современные сайты и магазины на Shopify.","about.p2":"Каждый проект сдаётся на трёх языках — армянском, русском и английском.","process.kicker":"Процесс","process.title":"Как мы работаем","p1.t":"Знакомство","p1.d":"Изучаем ваш бренд, цели и аудиторию.","p2.t":"Дизайн","p2.d":"Прототипы и готовый UI в вашей палитре.","p3.t":"Разработка","p3.d":"Чистая вёрстка и Shopify-разработка.","p4.t":"Запуск","p4.d":"Тесты, переводы и публикация.","contact.kicker":"Контакты","contact.title":"Давайте создадим что-то красивое","contact.sub":"Расскажите о вашей идее — ответим в течение дня.","contact.btn":"Написать в Instagram","contact.mailbtn":"Написать на почту","contact.email":"wwebspacestudio@gmail.com","footer.rights":"© 2026 Web Space Studio. Все права защищены."},
-hy:{"nav.services":"Ծառայություններ","nav.about":"Մեր մասին","nav.contact":"Կապ","hero.badge":"Վեբ դիզայն · Shopify","hero.t1":"Մենք ստեղծում ենք","hero.t2":"թվային տարածքներ","hero.t3":"որոնք զարգացնում են Ձեր բիզնեսը","hero.sub":"Կայքեր, Shopify խանութներ, լենդինգներ և վերափոխում։","hero.cta1":"Սկսել նախագիծ","hero.cta2":"Ծառայություններ","services.kicker":"Ծառայություններ","services.title":"Ինչ ենք ստեղծում Ձեզ համար","s1.title":"Անհատական կայքեր","s1.desc":"Գեղեցիկ, արագ և ադապտիվ կայքեր՝ ըստ Ձեր բրենդի։","s2.title":"Shopify առցանց խանութներ","s2.desc":"E-commerce ամբողջությամբ. կարգավորում, դիզայն, մեկնարկ։","s3.title":"Լենդինգ էջեր","s3.desc":"Բարձր կոնվերսիայով մեկ էջանոց կայքեր գովազդի համար։","s4.title":"Կայքերի վերափոխում","s4.desc":"Գոյություն ունեցող կայքերի դիզայնի և արտաքին տեսքի բարելավում. ժամանակակից տեսք, հարմարավետություն, արագություն։","about.kicker":"Մեր մասին","about.title":"Փոքրիկ ստուդիա՝ մեծ ուշադրությամբ մանրուքներին","about.p1":"Web Space Studio-ը նախագծում և մշակում է ժամանակակից կայքեր և Shopify խանութներ։","about.p2":"Յուրաքանչյուր նախագիծ հանձնվում է երեք լեզուներով։","process.kicker":"Գործընթաց","process.title":"Ինչպես ենք աշխատում","p1.t":"Ծանոթություն","p1.d":"Ծանոթանում ենք Ձեր բրենդի և նպատակների հետ։","p2.t":"Դիզայն","p2.d":"Նախագծեր և պատրաստի UI՝ Ձեր պալիտրայով։","p3.t":"Մշակում","p3.d":"Մաքուր վերջնամշակում և Shopify մշակում։","p4.t":"Մեկնարկ","p4.d":"Թեստավորում, թարգմանություններ և հրապարակում։","contact.kicker":"Կապ","contact.title":"Եկեք ստեղծենք գեղեցիկը","contact.sub":"Պատմեք Ձեր գաղափարի մասին — կպատասխանենք մեկ օրվա ընթացքում։","contact.btn":"Գրել մեզ Instagram-ում","contact.mailbtn":"Գրել էլփոստով","contact.email":"wwebspacestudio@gmail.com","footer.rights":"© 2026 Web Space Studio. Բոլոր իրավունքները պաշտպանված են։"}
+en:{
+"nav.services":"Services","nav.about":"About","nav.contact":"Contact",
+"hero.badge":"Web Design · Shopify",
+"hero.t1":"We turn ideas into","hero.t2":"beautiful digital experiences",
+"hero.sub":"We create modern, stylish and functional websites that bring your brand to life.",
+"hero.sub2":"From Shopify stores to personalized websites and landing pages, every project is designed with attention to detail, creativity and purpose.",
+"hero.tagline":"Your vision. Our creativity.",
+"hero.cta1":"Start a project","hero.cta2":"See services",
+"services.kicker":"What We Do",
+"services.title":"Websites designed to make an impression",
+"services.sub":"Whether you're starting a new business, refreshing your existing website or building your personal brand, we create digital experiences tailored to your needs.",
+"s1.title":"Shopify Store Creation","s1.desc":"Full e-commerce setup: design, products, payments and launch.",
+"s2.title":"Shopify Redesign & Updates","s2.desc":"Improving the design and appearance of existing stores — modern look, better UX.",
+"s3.title":"Personal Websites","s3.desc":"Beautiful, fast, responsive websites tailored to your personal brand.",
+"s4.title":"Landing Page Design","s4.desc":"High-converting one-page sites for ads, launches and campaigns.",
+"about.kicker":"A Little About Us",
+"about.title":"We believe every brand deserves a unique digital presence",
+"about.p1":"At Web Space Studio, we create thoughtfully designed websites that combine aesthetics, functionality and simplicity.",
+"about.p2":"Our goal is to turn your ideas into beautiful online experiences that reflect your brand and connect with your audience.",
+"about.tagline":"Let's create something meaningful together.",
+"process.kicker":"Process","process.title":"How we work",
+"p1.t":"Discover","p1.d":"We learn your brand, goals and audience.",
+"p2.t":"Design","p2.d":"Wireframes and polished UI in your palette.",
+"p3.t":"Build","p3.d":"Clean front-end and Shopify development.",
+"p4.t":"Launch","p4.d":"Testing, translation, and going live.",
+"contact.kicker":"Contact","contact.title":"Let's build something beautiful",
+"contact.sub":"Tell us about your idea — we reply within a day.",
+"contact.btn":"Message us on Instagram","contact.mailbtn":"Write us an email",
+"contact.email":"wwebspacestudio@gmail.com",
+"footer.rights":"© 2026 Web Space Studio. All rights reserved."
+},
+ru:{
+"nav.services":"Услуги","nav.about":"О студии","nav.contact":"Контакты",
+"hero.badge":"Веб-дизайн · Shopify",
+"hero.t1":"Мы превращаем идеи в","hero.t2":"красивые цифровые решения",
+"hero.sub":"Мы создаём современные, стильные и функциональные сайты, которые оживляют ваш бренд.",
+"hero.sub2":"От магазинов на Shopify до персональных сайтов и лендингов — каждый проект создан с вниманием к деталям, креативностью и целью.",
+"hero.tagline":"Ваше видение. Наше творчество.",
+"hero.cta1":"Начать проект","hero.cta2":"Наши услуги",
+"services.kicker":"Что мы делаем",
+"services.title":"Сайты, которые производят впечатление",
+"services.sub":"Начинаете новый бизнес, обновляете существующий сайт или создаёте личный бренд — мы создаём цифровые решения под ваши задачи.",
+"s1.title":"Создание Shopify-магазина","s1.desc":"Полный запуск e-commerce: дизайн, товары, платежи и старт.",
+"s2.title":"Редизайн и обновление Shopify","s2.desc":"Улучшение дизайна и внешнего вида магазинов: современный вид, удобный UX.",
+"s3.title":"Персональные сайты","s3.desc":"Красивые, быстрые и адаптивные сайты для вашего личного бренда.",
+"s4.title":"Дизайн лендингов","s4.desc":"Одностраничные сайты с высокой конверсией для рекламы и запусков.",
+"about.kicker":"Немного о нас",
+"about.title":"Мы верим, что каждый бренд заслуживает уникального цифрового присутствия",
+"about.p1":"В Web Space Studio мы создаём продуманные сайты, сочетающие эстетику, функциональность и простоту.",
+"about.p2":"Наша цель — превратить ваши идеи в красивые онлайн-решения, которые отражают ваш бренд и находят отклик у аудитории.",
+"about.tagline":"Давайте создадим что-то значимое вместе.",
+"process.kicker":"Процесс","process.title":"Как мы работаем",
+"p1.t":"Знакомство","p1.d":"Изучаем ваш бренд, цели и аудиторию.",
+"p2.t":"Дизайн","p2.d":"Прототипы и готовый UI в вашей палитре.",
+"p3.t":"Разработка","p3.d":"Чистая вёрстка и Shopify-разработка.",
+"p4.t":"Запуск","p4.d":"Тесты, переводы и публикация.",
+"contact.kicker":"Контакты","contact.title":"Давайте создадим что-то красивое",
+"contact.sub":"Расскажите о вашей идее — ответим в течение дня.",
+"contact.btn":"Написать в Instagram","contact.mailbtn":"Написать на почту",
+"contact.email":"wwebspacestudio@gmail.com",
+"footer.rights":"© 2026 Web Space Studio. Все права защищены."
+},
+hy:{
+"nav.services":"Ծառայություններ","nav.about":"Մեր մասին","nav.contact":"Կապ",
+"hero.badge":"Վեբ դիզայն · Shopify",
+"hero.t1":"Մենք գաղափարները վերածում ենք","hero.t2":"գեղեցիկ թվային փորձառությունների",
+"hero.sub":"Մենք ստեղծում ենք ժամանակակից, ոճային և ֆունկցիոնալ կայքեր, որոնք կենդանացնում են Ձեր բրենդը։",
+"hero.sub2":"Shopify խանութներից մինչև անհատական կայքեր և լենդինգներ՝ յուրաքանչյուր նախագիծ մշակվում է ուշադրությամբ մանրուքների, ստեղծագործականությամբ և նպատակով։",
+"hero.tagline":"Ձեր տեսլականը։ Մեր ստեղծագործականությունը։",
+"hero.cta1":"Սկսել նախագիծ","hero.cta2":"Ծառայություններ",
+"services.kicker":"Ինչ ենք անում",
+"services.title":"Կայքեր, որոնք տպավորություն են թողնում",
+"services.sub":"Անկախ նրանից՝ սկսում եք նոր բիզնես, թարմացնում եք կայքը, թե կառուցում եք անձնական բրենդ՝ մենք ստեղծում ենք Ձեր կարիքներին հարմարեցված թվային փորձառություններ։",
+"s1.title":"Shopify խանութի ստեղծում","s1.desc":"E-commerce լիարժեք մեկնարկ. դիզայն, ապրանքներ, վճարումներ և գործարկում։",
+"s2.title":"Shopify վերափոխում և թարմացում","s2.desc":"Գոյություն ունեցող խանութների դիզայնի բարելավում. ժամանակակից տեսք, հարմարավետ UX։",
+"s3.title":"Անհատական կայքեր","s3.desc":"Գեղեցիկ, արագ և ադապտիվ կայքեր՝ Ձեր անձնական բրենդի համար։",
+"s4.title":"Լենդինգ էջերի դիզայն","s4.desc":"Բարձր կոնվերսիայով մեկ էջանոց կայքեր գովազդի և մեկնարկների համար։",
+"about.kicker":"Մի փոքր մեր մասին",
+"about.title":"Մենք հավատում ենք, որ յուրաքանչյուր բրենդ արժանի է յուրահատուկ թվային ներկայության",
+"about.p1":"Web Space Studio-ում մենք ստեղծում ենք մտածված կայքեր, որոնք համատեղում են գեղագիտությունը, ֆունկցիոնալությունը և պարզությունը։",
+"about.p2":"Մեր նպատակն է Ձեր գաղափարները վերածել գեղեցիկ առցանց փորձառությունների, որոնք արտացոլում են Ձեր բրենդը և կապվում Ձեր լսարանի հետ։",
+"about.tagline":"Եկեք միասին ստեղծենք ինչ-որ նշանակալի։",
+"process.kicker":"Գործընթաց","process.title":"Ինչպես ենք աշխատում",
+"p1.t":"Ծանոթություն","p1.d":"Ծանոթանում ենք Ձեր բրենդի և նպատակների հետ։",
+"p2.t":"Դիզայն","p2.d":"Նախագծեր և պատրաստի UI՝ Ձեր պալիտրայով։",
+"p3.t":"Մշակում","p3.d":"Մաքուր վերջնամշակում և Shopify մշակում։",
+"p4.t":"Մեկնարկ","p4.d":"Թեստավորում, թարգմանություններ և հրապարակում։",
+"contact.kicker":"Կապ","contact.title":"Եկեք ստեղծենք գեղեցիկը",
+"contact.sub":"Պատմեք Ձեր գաղափարի մասին — կպատասխանենք մեկ օրվա ընթացքում։",
+"contact.btn":"Գրել մեզ Instagram-ում","contact.mailbtn":"Գրել էլփոստով",
+"contact.email":"wwebspacestudio@gmail.com",
+"footer.rights":"© 2026 Web Space Studio. Բոլոր իրավունքները պաշտպանված են։"
+}
 };
 function setLang(l){
   document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(I18N[l]&&I18N[l][k])el.textContent=I18N[l][k];});
