@@ -56,6 +56,11 @@
   .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
   .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
   .card{background:var(--fantasy);border-radius:20px;padding:32px 26px;box-shadow:0 10px 26px rgba(61,46,44,.07);border-top:5px solid var(--accent,var(--rose))}
+  /* ---- նոր՝ իկոնկաի համար ---- */
+  .card-icon{width:58px;height:58px;border-radius:16px;background:var(--iconbg,var(--sand));display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .card-icon svg{width:28px;height:28px;stroke:var(--tobago);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card-icon img{width:58px;height:58px;border-radius:16px;object-fit:cover}
+  /* ------------------------------ */
   .card .num{font-family:var(--serif);color:var(--rose);letter-spacing:.2em;margin-bottom:12px}
   .card h3{font-size:1.25rem;margin-bottom:10px}
   .card p{font-size:.92rem;opacity:.75}
@@ -85,7 +90,6 @@
   .contact-info{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-size:.9rem;opacity:.85}
   .contact-info a{color:var(--fantasy);text-decoration:none;transition:.3s}
   .contact-info a:hover{color:var(--rose)}
-  .handle{margin-top:18px;font-size:.85rem;letter-spacing:.12em;color:var(--sand)}
   footer{background:var(--tobago);color:rgba(250,247,245,.6);text-align:center;padding:24px;font-size:.85rem}
 
   @media(max-width:860px){
@@ -135,10 +139,43 @@
   <div class="wrap">
     <div class="sec-head reveal"><p class="kicker" data-i18n="services.kicker">Services</p><h2 data-i18n="services.title">What we create for you</h2></div>
     <div class="grid4">
-      <article class="card reveal" style="--accent:var(--rose)"><div class="num">01</div><h3 data-i18n="s1.title">Custom Websites</h3><p data-i18n="s1.desc">Beautiful, fast, responsive websites for your brand.</p></article>
-      <article class="card reveal" style="--accent:var(--sand)"><div class="num">02</div><h3 data-i18n="s2.title">Shopify Online Stores</h3><p data-i18n="s2.desc">Full e-commerce: setup, design, products, payments, launch.</p></article>
-      <article class="card reveal" style="--accent:var(--tobago)"><div class="num">03</div><h3 data-i18n="s3.title">Landing Pages</h3><p data-i18n="s3.desc">High-converting one-page sites for ads and campaigns.</p></article>
-      <article class="card reveal" style="--accent:var(--vanilla)"><div class="num">04</div><h3 data-i18n="s4.title">Website Redesign</h3><p data-i18n="s4.desc">Improving the design and appearance of existing websites — modern look, better UX, faster performance.</p></article>
+
+      <article class="card reveal" style="--accent:var(--rose);--iconbg:var(--vanilla)">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="6" cy="6.5" r=".5"/><circle cx="8.5" cy="6.5" r=".5"/></svg>
+        </div>
+        <div class="num">01</div>
+        <h3 data-i18n="s1.title">Custom Websites</h3>
+        <p data-i18n="s1.desc">Beautiful, fast, responsive websites for your brand.</p>
+      </article>
+
+      <article class="card reveal" style="--accent:var(--sand);--iconbg:var(--rose)">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg>
+        </div>
+        <div class="num">02</div>
+        <h3 data-i18n="s2.title">Shopify Online Stores</h3>
+        <p data-i18n="s2.desc">Full e-commerce: setup, design, products, payments, launch.</p>
+      </article>
+
+      <article class="card reveal" style="--accent:var(--tobago);--iconbg:var(--sand)">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2c3 2.5 5 6.5 5 10l-3 3h-4l-3-3c0-3.5 2-7.5 5-10z"/><circle cx="12" cy="9" r="2"/><path d="M9 15l-2 5M15 15l2 5M12 15v6"/></svg>
+        </div>
+        <div class="num">03</div>
+        <h3 data-i18n="s3.title">Landing Pages</h3>
+        <p data-i18n="s3.desc">High-converting one-page sites for ads and campaigns.</p>
+      </article>
+
+      <article class="card reveal" style="--accent:var(--vanilla);--iconbg:var(--vanilla)">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8l1.4 1.4M17.8 6.2l1.4-1.4"/><path d="M3 21l9.5-9.5M12.5 8.5l3 3"/></svg>
+        </div>
+        <div class="num">04</div>
+        <h3 data-i18n="s4.title">Website Redesign</h3>
+        <p data-i18n="s4.desc">Improving the design and appearance of existing websites — modern look, better UX, faster performance.</p>
+      </article>
+
     </div>
   </div>
 </section>
